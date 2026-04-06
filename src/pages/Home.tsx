@@ -74,7 +74,6 @@ const Home = () => {
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, ease: "easeOut" }}
-            className="bg-charcoal/50 backdrop-blur-md rounded-2xl px-10 py-12 max-w-5xl border border-white/10"
           >
             <motion.div
               className="w-20 h-[1px] mx-auto mb-8"
@@ -83,11 +82,11 @@ const Home = () => {
               animate={{ scaleX: 1 }}
               transition={{ duration: 1.5, delay: 0.5 }}
             />
-            <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold text-cream leading-tight">
+            <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold text-cream leading-tight max-w-5xl">
               Yes Hotel – Where Every Stay Becomes an{" "}
               <span className="gold-text">Unforgettable Story</span>
             </h1>
-            <p className="font-body text-cream/80 text-lg md:text-xl mt-6 tracking-widest uppercase">
+            <p className="font-body text-cream/70 text-lg md:text-xl mt-6 tracking-widest uppercase">
               Pontianak's Most Exclusive Urban Sanctuary
             </p>
             <motion.div
