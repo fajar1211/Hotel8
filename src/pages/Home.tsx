@@ -63,23 +63,7 @@ const Home = () => {
       {/* HERO */}
       <section className="relative h-screen overflow-hidden">
         <div className="absolute inset-0" style={{ transform: `translateY(${heroOffset}px)` }}>
-          <div className="absolute inset-0 grid grid-cols-1 md:grid-cols-2 h-full">
-            <div className="relative overflow-hidden">
-              <img src={hotelExterior} alt="Yes Hotel Exterior" className="w-full h-full object-cover animate-ken-burns" />
-            </div>
-            <div className="relative overflow-hidden hidden md:block">
-              <img src={hotelPool} alt="Yes Hotel Pool" className="w-full h-full object-cover animate-ken-burns" style={{ animationDelay: "10s" }} />
-              {/* Water ripple overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-pool-blue/20 to-transparent">
-                <motion.div
-                  className="absolute bottom-0 left-0 right-0 h-1/2"
-                  style={{ background: "linear-gradient(0deg, hsl(205 100% 82% / 0.15), transparent)" }}
-                  animate={{ opacity: [0.3, 0.6, 0.3] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                />
-              </div>
-            </div>
-          </div>
+          <img src={hotelExterior} alt="Yes Hotel Exterior" className="absolute inset-0 w-full h-full object-cover animate-ken-burns" />
           <div className="absolute inset-0 bg-gradient-to-b from-charcoal/60 via-charcoal/30 to-charcoal/70" />
         </div>
 
